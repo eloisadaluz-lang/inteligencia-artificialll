@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hub de Materiais — Mural de Estudos</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topo">
+    <h1>Hub de Materiais — Mural de Estudos</h1>
+    <p class="subtitulo">
+      Protótipo para reunir PDFs, vídeos, anotações e fotos da lousa por tópico.
+    </p>
+  </header>
+
+  <main class="container">
+    <section class="controles" aria-label="Filtros e novo material">
+      <div class="campo">
+        <label for="filtro-topico">Filtrar por tópico</label>
+        <select id="filtro-topico">
+          <option value="Todos">Todos</option>
+          <option value="Genética">Genética</option>
+          <option value="História">História</option>
+          <option value="Matemática">Matemática</option>
+        </select>
+      </div>
+
+      <div class="campo">
+        <label for="novo-titulo">Título do material</label>
+        <input
+          id="novo-titulo"
+          type="text"
+          placeholder="Ex.: Resumo Leis de Mendel.pdf"
+        />
+      </div>
+
+      <div class="campo">
+        <label for="novo-tipo">Formato</label>
+        <select id="novo-tipo">
+          <option value="PDF">PDF</option>
+          <option value="Vídeo">Vídeo</option>
+          <option value="Imagem">Imagem</option>
+          <option value="Anotação">Anotação</option>
+        </select>
+      </div>
+
+      <div class="campo">
+        <label for="novo-topico">Tópico de destino</label>
+        <select id="novo-topico">
+          <option value="Genética">Genética</option>
+          <option value="História">História</option>
+          <option value="Matemática">Matemática</option>
+        </select>
+      </div>
+
+      <button id="btn-adicionar" type="button">Adicionar ao mural</button>
+    </section>
+
+    <section aria-label="Lista de materiais">
+      <p id="contador" class="contador"></p>
+      <div id="mural" class="mural"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
